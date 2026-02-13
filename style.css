@@ -1,0 +1,128 @@
+body{
+  overflow-x: hidden;
+  background-image: url(./food.png);
+  background-repeat: no-repeat;
+  background-size: 1300px;
+  position: relative;
+  left: 100px;
+  font-family: "Imperial Script", cursive;
+  font-style: normal;
+  font-weight: bold;
+
+}.search{
+  width: 300px;
+  box-shadow: 2px 2px 10px gray;
+  border-radius: 5px;
+}
+.cart{
+  position: relative;
+  left: 20px;
+}
+.header{
+  background-image: url(./food.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 950px;
+}
+.heading{
+    font-family: "Lobster", sans-serif;
+  font-size: 100px;
+  position: relative;
+}
+.heading:hover{
+  text-shadow: 10px 10px 5px #e6607d ;
+  cursor: pointer;
+}
+.hero{
+  position: relative;
+  top: 100px;
+  right: 150px;
+}
+.btn{
+  background-color: #e6607d;
+  color: white;
+  font-weight: bold;
+}
+.btn:hover{
+  background-color: transparent;
+  color: #e6607d;
+  border: #e6607d 2px solid;
+  cursor: pointer;
+  
+}
+.arrow{
+  width: 300px;
+  position: relative;
+  right: -139px;
+  bottom: 20px;
+}
+.p-1{
+  text-align: center;
+}
+  .p-1:hover{
+  text-shadow: 10px 10px 5px #e6607d ;
+  cursor: pointer;
+}
+
+
+
+.h1-div{
+  text-align: center;
+  position: relative;
+  bottom:50px ;
+  
+  left: 350px;
+    font-size: 40px;
+
+}
+.h1-div:hover{
+  text-shadow: 10px 10px 5px #e6607d ;
+  cursor: pointer;
+}
+.second-first{
+  background-color: pink;
+  position: relative;
+  bottom: 150px;
+  right: 100px;
+  height: 900px;
+   font-family: "Imperial Script", cursive;
+  font-style: normal;
+  font-weight: bold;
+}
+
+
+.one{
+  border: 3px solid rgb(179, 58, 78);
+  border-radius: 25px;
+  
+}
+.one:hover{
+  background-color: rgb(212, 127, 141);
+  border: 2px solid rgb(150, 44, 61);
+}
+.two{
+    border: 3px solid rgb(179, 58, 78);
+  border-radius: 25px;
+  
+   
+}
+.two:hover{
+  background-color: rgb(212, 127, 141);
+  border: 2px solid rgb(150, 44, 61);
+}
+.three{
+    border: 3px solid rgb(179, 58, 78);
+  border-radius: 25px;
+ 
+}
+.main{
+  position: relative;
+  bottom: 50px;
+   font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.three:hover{
+  background-color: rgb(212, 127, 141);
+  border: 2px solid rgb(150, 44, 61);
+}
